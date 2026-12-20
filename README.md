@@ -70,6 +70,7 @@
 
 | 이름 | 링크 | 설명 | 설치 명령어 |
 |------|------|------|-------------|
+| **SealedIn MCP** | [Source](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) | Read-only model, pricing and documentation discovery for a privacy-focused AI router with no registration, uncensored models and abliterated routes; inference is separately prepaid. | `npx -y sealedin-mcp` |
 | **Memory** | [github.com/modelcontextprotocol/servers/src/memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory) | 지식 그래프 기반 영구 메모리 시스템 | `npx -y @modelcontextprotocol/server-memory` |
 | **Sequential Thinking** | [github.com/modelcontextprotocol/servers/src/sequentialthinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) | 분기/수정/검증을 통한 구조적 사고 프로세스 | `npx -y @modelcontextprotocol/server-sequential-thinking` |
 | **Qdrant** | [github.com/qdrant/mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) | Qdrant 벡터 DB 위에 시맨틱 메모리 레이어 구축 | `uvx mcp-server-qdrant` |
